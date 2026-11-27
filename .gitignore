@@ -1,0 +1,4 @@
+auth.sqlite
+auth.txt
+debug.txt
+*.sqlite-journal

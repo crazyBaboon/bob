@@ -1,0 +1,17 @@
+enable_damage = false
+creative_mode = true
+mod_storage_backend = sqlite3
+auth_backend = sqlite3
+player_backend = sqlite3
+backend = sqlite3
+gameid = minetest
+world_name = bob
+server_announce = false
+load_mod_unified_inventory = mods/unified_inventory
+load_mod_m_blocks_v4 = mods/m_blocks_v4
+load_mod_tnt_revamped = mods/tnt_revamped
+load_mod_mobs_animal = mods/mobs_animal
+load_mod_mobs = mods/mobs
+load_mod_i3 = mods/i3
+load_mod_animalia = mods/animalia
+load_mod_creatura = mods/creatura
